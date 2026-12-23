@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sophia Mary, software engineer in Bengaluru. Python, Django and React, with fintech experience in mutual fund reconciliation.">
+<title>Sophia Mary — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAF8F3;
+    --bg-alt: #F1ECE0;
+    --strong: #1B1B18;
+    --muted: #4A4437;
+    --body-text: #3A3529;
+    --date: #6B6459;
+    --border: #E4DFD5;
+    --tag-bg: rgba(91,79,229,0.10);
+    --on-accent: #FAF8F3;
+    --highlight: #5B4FE5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #18140F;
+      --bg-alt: #221C14;
+      --strong: #F4EFE4;
+      --muted: #C9C0AE;
+      --body-text: #D9D1C0;
+      --date: #9A9080;
+      --border: #3B362C;
+      --tag-bg: rgba(124,58,237,0.22);
+      --on-accent: #18140F;
+      --highlight: #9C8CFF;
+    }
+  }
+  [data-theme="light"] {
+    --bg: #FAF8F3;
+    --bg-alt: #F1ECE0;
+    --strong: #1B1B18;
+    --muted: #4A4437;
+    --body-text: #3A3529;
+    --date: #6B6459;
+    --border: #E4DFD5;
+    --tag-bg: rgba(91,79,229,0.10);
+    --on-accent: #FAF8F3;
+    --highlight: #5B4FE5;
+  }
+  [data-theme="dark"] {
+    --bg: #18140F;
+    --bg-alt: #221C14;
+    --strong: #F4EFE4;
+    --muted: #C9C0AE;
+    --body-text: #D9D1C0;
+    --date: #9A9080;
+    --border: #3B362C;
+    --tag-bg: rgba(124,58,237,0.22);
+    --on-accent: #18140F;
+    --highlight: #9C8CFF;
+  }
+  .tag { font-size:12px; padding:3px 10px; border-radius:999px; }
+  .tag-blue { background:#DCEAFB; color:#1D4ED8; }
+  .tag-green { background:#DCF5E3; color:#15803D; }
+  .tag-purple { background:#F1E5FB; color:#7C3AED; }
+  .tag-orange { background:#FDE8D2; color:#C2570C; }
+  @media (prefers-color-scheme: dark) {
+    .tag-blue { background:rgba(37,84,166,0.28); color:#9DC4FF; }
+    .tag-green { background:rgba(21,128,61,0.28); color:#8FE3AE; }
+    .tag-purple { background:rgba(124,58,237,0.28); color:#D2B8FF; }
+    .tag-orange { background:rgba(194,87,12,0.28); color:#FFC08A; }
+  }
+  [data-theme="light"] .tag-blue { background:#DCEAFB; color:#1D4ED8; }
+  [data-theme="light"] .tag-green { background:#DCF5E3; color:#15803D; }
+  [data-theme="light"] .tag-purple { background:#F1E5FB; color:#7C3AED; }
+  [data-theme="light"] .tag-orange { background:#FDE8D2; color:#C2570C; }
+  [data-theme="dark"] .tag-blue { background:rgba(37,84,166,0.28); color:#9DC4FF; }
+  [data-theme="dark"] .tag-green { background:rgba(21,128,61,0.28); color:#8FE3AE; }
+  [data-theme="dark"] .tag-purple { background:rgba(124,58,237,0.28); color:#D2B8FF; }
+  [data-theme="dark"] .tag-orange { background:rgba(194,87,12,0.28); color:#FFC08A; }
+  .pill { font-size:14px; padding:6px 14px; border-radius:999px; border:1px solid transparent; }
+  .pill-blue { background:#DCEAFB; color:#1D4ED8; }
+  .pill-green { background:#DCF5E3; color:#15803D; }
+  .pill-purple { background:#F1E5FB; color:#7C3AED; }
+  .pill-orange { background:#FDE8D2; color:#C2570C; }
+  @media (prefers-color-scheme: dark) {
+    .pill-blue { background:rgba(37,84,166,0.28); color:#9DC4FF; }
+    .pill-green { background:rgba(21,128,61,0.28); color:#8FE3AE; }
+    .pill-purple { background:rgba(124,58,237,0.28); color:#D2B8FF; }
+    .pill-orange { background:rgba(194,87,12,0.28); color:#FFC08A; }
+  }
+  [data-theme="light"] .pill-blue { background:#DCEAFB; color:#1D4ED8; }
+  [data-theme="light"] .pill-green { background:#DCF5E3; color:#15803D; }
+  [data-theme="light"] .pill-purple { background:#F1E5FB; color:#7C3AED; }
+  [data-theme="light"] .pill-orange { background:#FDE8D2; color:#C2570C; }
+  [data-theme="dark"] .pill-blue { background:rgba(37,84,166,0.28); color:#9DC4FF; }
+  [data-theme="dark"] .pill-green { background:rgba(21,128,61,0.28); color:#8FE3AE; }
+  [data-theme="dark"] .pill-purple { background:rgba(124,58,237,0.28); color:#D2B8FF; }
+  [data-theme="dark"] .pill-orange { background:rgba(194,87,12,0.28); color:#FFC08A; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: 'Public Sans', system-ui, sans-serif; color: var(--strong); background: var(--bg); }
+  h1, h2 { font-family: 'Fraunces', Georgia, serif; }
+  a { text-decoration: none; }
+  .u:hover { color: var(--strong); }
+  @keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    10%, 30% { transform: rotate(14deg); }
+    20% { transform: rotate(-8deg); }
+    40% { transform: rotate(14deg); }
+    50% { transform: rotate(-4deg); }
+    60% { transform: rotate(10deg); }
+  }
+  .wave-emoji { display:inline-block; transform-origin:70% 70%; animation: wave 2.4s ease-in-out infinite; }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in { opacity:0; animation: fadeInUp 0.7s ease-out forwards; }
+  .fade-in-1 { animation-delay: 0.05s; }
+  .fade-in-2 { animation-delay: 0.18s; }
+  .fade-in-3 { animation-delay: 0.3s; }
+  .fade-in-4 { animation-delay: 0.42s; }
+  .fade-in-5 { animation-delay: 0.54s; }
+  .fade-in-6 { animation-delay: 0.66s; }
+  .btn-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .btn-hover:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,0.14); }
+  .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+  .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(0,0,0,0.10); }
+  .icon-badge { transition: transform 0.2s ease; }
+  .icon-badge:hover { transform: scale(1.1); }
+  .tag, .pill { transition: transform 0.15s ease; }
+  .tag:hover, .pill:hover { transform: translateY(-2px); }
+  #theme-toggle { transition: transform 0.4s ease, background 0.2s ease; }
+  #theme-toggle:hover { transform: rotate(20deg); }
+  @media (prefers-reduced-motion: reduce) {
+    .fade-in { opacity:1; animation:none; }
+    .wave-emoji { animation:none; }
+    html { scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+<div id="page-root" data-theme="light" style="width:100%; min-height:100vh; background:var(--bg); box-sizing:border-box;">
+  <button id="theme-toggle" aria-label="Toggle color theme" style="position:fixed; top:20px; right:20px; width:40px; height:40px; border-radius:999px; border:1px solid var(--border); background:var(--bg); color:var(--strong); display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:20; padding:0;">
+    <span id="icon-sun" style="display:none; align-items:center; justify-content:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span>
+    <span id="icon-moon" style="display:inline-flex; align-items:center; justify-content:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></span>
+  </button>
+  <div style="max-width:960px; margin:0 auto; padding:0 24px 120px 24px; display:flex; flex-direction:column;">
+
+    <div class="fade-in fade-in-1" style="min-height:100vh; box-sizing:border-box; padding:72px 0 64px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:20px; border-bottom:1px solid var(--border);">
+      <div style="font-size:22px; color:var(--muted);"><span class="wave-emoji" style="margin-right:8px;">👋</span>Hello, I'm</div>
+      <h1 style="margin:0; font-size:56px; font-weight:700; line-height:1.05; color:var(--strong);">Sophia Mary</h1>
+      <p style="margin:0 auto; max-width:620px; font-size:20px; line-height:1.55; color:var(--muted);">I am a software engineer with <span style="color:var(--highlight); font-weight:700;">nearly 6 years</span> at a fintech startup, working on mutual fund data, debt investment integrations and internal tools, with an additional 2 years in quality assurance.</p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:4px;">
+        <span class="pill pill-blue">Python &amp; Django</span>
+        <span class="pill pill-green">Java &amp; Spring Boot</span>
+        <span class="pill pill-purple">JavaScript &amp; React</span>
+        <span class="pill pill-orange">AWS</span>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:20px; margin-top:16px;">
+        <a href="mailto:sofy.mary@outlook.com" class="btn-hover" style="display:inline-flex; align-items:center; justify-content:center; height:52px; font-size:15px; font-weight:600; padding:0 28px; border-radius:999px; background:linear-gradient(135deg, #4F46E5, #9333EA); color:#FFFFFF; min-width:190px; box-sizing:border-box;">Get in touch</a>
+        <a href="#projects" class="btn-hover" style="display:inline-flex; align-items:center; justify-content:center; height:52px; font-size:15px; font-weight:600; padding:0 28px; border-radius:999px; border:1px solid var(--border); color:var(--strong); min-width:190px; box-sizing:border-box;">View projects</a>
+        <a href="#experience" class="btn-hover" style="display:inline-flex; align-items:center; justify-content:center; height:52px; font-size:15px; font-weight:600; padding:0 28px; border-radius:999px; border:1px solid var(--border); color:var(--strong); min-width:190px; box-sizing:border-box;">View experience</a>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:14px; margin-top:8px;">
+        <a href="https://www.linkedin.com/in/sophia-mary/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon-badge" style="width:44px; height:44px; border-radius:999px; background:#0A66C2; color:#FFFFFF; display:flex; align-items:center; justify-content:center; font-size:15px; font-weight:700; font-family:'Public Sans', system-ui, sans-serif;">in</a>
+        <a href="https://github.com/SophiMary" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon-badge" style="width:44px; height:44px; border-radius:999px; background:#171717; color:#FFFFFF; display:flex; align-items:center; justify-content:center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="https://docs.google.com/document/d/1ngnBVrMYomZbUxjiIS46LfQhkHRjYngl1tVyx45NPkg/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Resume" class="icon-badge" style="width:44px; height:44px; border-radius:999px; background:#16A34A; color:#FFFFFF; display:flex; align-items:center; justify-content:center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        </a>
+      </div>
+    </div>
+
+    <div id="experience" class="fade-in fade-in-2" style="padding-top:64px; display:flex; flex-direction:column; gap:36px; border-bottom:1px solid var(--border); padding-bottom:64px;">
+      <h2 style="margin:0; font-size:30px; font-weight:600; color:var(--strong); text-align:center;">Experience</h2>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="font-size:19px; font-weight:700; color:var(--strong);">Software Engineer · Cube Consumer Services Pvt. Ltd.</div>
+          <div style="font-size:14px; color:var(--date);">Jan 2021 – Present · Remote</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag tag-blue">Django</span>
+          <span class="tag tag-green">Spring Boot</span>
+          <span class="tag tag-purple">React / Redux</span>
+          <span class="tag tag-blue">Python</span>
+          <span class="tag tag-blue">MySQL</span>
+        </div>
+        <ul style="margin:4px 0 0; padding-left:20px; color:var(--body-text); font-size:16px; line-height:1.7;">
+          <li>Built a Python/pandas reconciliation engine that matches internal mutual fund transactions against CAMS and KFIN data and classifies each as verified, duplicate or missing.</li>
+          <li>Introduced NAV-based matching to catch duplicates caused by gaps between order and settlement dates, improving detection over date-only matching.</li>
+          <li>Integrated debt investment partners (Grip, Faircent and Liquiloans), growing the company's user base and revenue.</li>
+          <li>Upgraded a legacy codebase from Python 3.7 to 3.12, resolving library and dependency compatibility.</li>
+          <li>Developed REST APIs with Django REST Framework, improving code quality.</li>
+          <li>Built internal tools for the sales team using React, Redux and Redux-Observable, contributing to revenue growth.</li>
+          <li>Added new features and maintained the codebase in Spring Boot.</li>
+          <li>Trained and mentored new team members, and interviewed candidates.</li>
+        </ul>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="font-size:19px; font-weight:700; color:var(--strong);">Frontend Engineer · Droyx (Freelance)</div>
+          <div style="font-size:14px; color:var(--date);">Nov 2020 – Jan 2021 · Remote</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag tag-purple">Next.js</span>
+          <span class="tag tag-purple">Material UI</span>
+        </div>
+        <ul style="margin:4px 0 0; padding-left:20px; color:var(--body-text); font-size:16px; line-height:1.7;">
+          <li>Translated design wireframes into responsive web apps using Next.js and Material UI.</li>
+          <li>Assessed UI/UX designs for technical feasibility and collaborated with backend engineers and designers.</li>
+        </ul>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="font-size:19px; font-weight:700; color:var(--strong);">QA Engineer · Nuchange Informatics</div>
+          <div style="font-size:14px; color:var(--date);">Sep 2019 – May 2020 · Bangalore</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag tag-orange">Cypress</span>
+          <span class="tag tag-purple">JavaScript</span>
+        </div>
+        <ul style="margin:4px 0 0; padding-left:20px; color:var(--body-text); font-size:16px; line-height:1.7;">
+          <li>Gathered client requirements and bridged the gap between clients and the organization, helping them build systems that solved their business needs.</li>
+          <li>Performed Smoke, Functional, Regression, Sanity &amp; AD-hoc testing to ensure the software meets the specified requirements and quality.</li>
+          <li>Automated test cases for the product using vanilla JavaScript in Cypress.</li>
+          <li>Developed web pages for the product using HTML, CSS, and JavaScript.</li>
+          <li>Provided onsite training for the clients.</li>
+          <li>Wrote User Manuals and Release Notes for the projects which helped clients walk through our application with ease.</li>
+        </ul>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="font-size:19px; font-weight:700; color:var(--strong);">QA Engineer · Pole To Win</div>
+          <div style="font-size:14px; color:var(--date);">Mar 2018 – Jul 2019 · Bangalore</div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag tag-orange">TestRail</span>
+          <span class="tag tag-orange">JIRA</span>
+        </div>
+        <ul style="margin:4px 0 0; padding-left:20px; color:var(--body-text); font-size:16px; line-height:1.7;">
+          <li>Performed Smoke, Functional, Regression, Compatibility, Sanity, and AD-hoc testing on a number of social media instant games to ensure the product meets the specified requirement and quality.</li>
+          <li>Prepared Daily, EOD, Weekly, and Vendor reports for clients which helped the clients stay up to date on the status of work.</li>
+          <li>Managed test cases and defect tracking on TestRail and JIRA.</li>
+        </ul>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="font-size:19px; font-weight:700; color:var(--strong);">Technical Support Engineer · IBM</div>
+          <div style="font-size:14px; color:var(--date);">Oct 2015 – Apr 2017 · Bangalore</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fade-in fade-in-3" style="padding-top:64px; padding-bottom:64px; display:flex; flex-direction:column; gap:12px; border-bottom:1px solid var(--border);">
+      <h2 style="margin:0; font-size:30px; font-weight:600; color:var(--strong); text-align:center;">Education</h2>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:4px;">
+        <div style="font-size:18px; font-weight:700; color:var(--strong);">B.E., Information Science &amp; Engineering</div>
+        <div style="font-size:15px; color:var(--date);">Sambhram Institute of Technology, Bangalore · 2015</div>
+      </div>
+    </div>
+
+    <div id="projects" class="fade-in fade-in-4" style="padding-top:64px; padding-bottom:64px; display:flex; flex-direction:column; gap:28px; border-bottom:1px solid var(--border);">
+      <h2 style="margin:0; font-size:30px; font-weight:600; color:var(--strong); text-align:center;">Projects &amp; Links</h2>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:16px; max-width:640px; width:100%; margin:0 auto;">
+        <a href="https://ellieandpip.co.in" target="_blank" rel="noopener noreferrer" class="card-hover" style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--highlight);">Live Online Shop</div>
+          <div style="display:flex; align-items:center; gap:10px; font-size:18px; font-weight:700;"><img src="data:image/webp;base64,UklGRggOAABXRUJQVlA4WAoAAAAQAAAAgwAAgwAAQUxQSAkEAAABoCvtv6M2+xMUnRV2RqjTOihdAHTcATOUCuOg2K5b6jUtwzjnnM0VaN0kSjkbjQNhK0dCI5hlz9+Z3XPO/9jfV0WEA7eRFCk5hoWjpnsBCDGwTY8vmFesJ/YHB3/ofLCfWFfMhbi+LQAkDGmxpaNrb762GHaUtb6+WTu6FNNCktMzsf/ck6qLvnSrT87tn+iRlq7x1ZztIBcdO7c63iUjg8krlTZytF25khyUjOCYkd9E7m7mjbGgRB//6fSGi0J0N9LTITkI6GaZoTBZ2dQDEqAZBReF6hYMTfiPQOKBg8J1HiR6hLL3ZB2lsH5yr8BbZ16iNL6cEXXjSKaBEtnIjAghajGUSmZF+ROeK6J0FufCnNmSqqGE1lJbuDKQbaKUNrMDHBm94aCkOjdGuRG5y1Ba2d0Iz6PUB35H6oeBGyi9N/wvbEvWkR8n63el4VQTCdhMhf0xX0USVuf9xaYiErEY9bN0C8loRTzTnWF0YJlur8w2kJCNWY/se4GkfLHPW8Z4Aol5oscLiTo16gkv9csDJOcDrTNGmx5toyP6ayToa71TMXsESXok8GemSzQpTf+ZNBI1/ef7C1Qp6H/iMKMKO/wHhvJI1vzQ7yQ36bKZ/D1xvIyEvRz+lfEyZcrjv7LiUsZd+TVZyCFpcz0/majQpjLxk/1t2rT3A0DwLBL3bBBAW6fOugYQq1KnGgNYYtRhSwBHkbxHYZtFH2ub/oY+b/T4F/p8iS+06NNaMFEBmpdVwOX7KuD+ugpYt1WA/UEFfHBUgIP/O6iGh6hhQWr4bVRDjFBDrFRDzqCG3EkNOaQacmk11BRqqK2UUGOqodZWQ89BDb0XNfSglNCLU0NPUg29WSX0qNXQq1fDzEIJsxs1zLCUMMtTw0xTCbNdNcy41TDrV89/HgAMglG7bUBHtAf0eKBBZxN1atQT4IGeE9Q40QNe3PeCFi/2gTdnG5RozIJHujOEwhXLdINXI4TqTSsC3o0WqVCMgh/niRR71XnwRTjVpEAzFQZ/bskSaNY62S3g14Eb8nNjAPwbuSv5+tjdCACfg/RHXgf6R4DRG9IuzLkxCvwcyEq60mZ2AHi6JVWTkVpqC/A1PCdhuCjOhYG7UUuyxTMrCiIcyUiVxzQyIyDGnpmX8vBypgeEufekJAl2/eReEGlP4oEEP1HOg0QPCFYzCoLbZG7B0EC8Ad0sC/xmsrKpB0AKQ9PpDUEPcDfS0yGQxuCYkRfQK9vMG2NBkMvB5JUK13K8XbmSHAQJ7Rpfzdmcvp2OnVsd7wJZ7ZnYf+5J1edn0q0+Obd/ogfkNqTFlo6uvfna8vAdZa2vb9aOLsW0EJAwsE2PL5hXrCf2B+fXPy3YT6wr5kJc3ybmBwAAAFZQOCDYCQAAsC0AnQEqhACEAD6RPJlIpaMioSsTfNCwEgljBigD9AED2SPFNYzeLt6+e986/fXN6HwG/+n/Sr5g5ANebv7lsw02TX97sSBrvk5+vuBU0qgni2TU+FP5//huwdMZZ//XHIEFTRRHOKW//5d2tnPa6Pgnlysx9KB4Hv+KmHC4UVWu5FUW+DFphYhnPmvdrymi9mHD1IuEQSeTIxYjFpZX8/wdv/lPy33Okxa/2YEnfwoxBfgG8i1hy978td0yyzTO2Jy177iUZn+foJHzhFj8S7bYlkhgHxZOS38Ad2G8rNr9K6kgQ5bCd0/BgHPQTc6HIQ+px5zIM1DyWbUysPTF7z/1BH5w/UfWuaUcp2pXs10mMjxtikX4F6Hot/ffLuaXWkcQLyWU1wg8lmQMi2nHxax1Eo56pFvFK+jW0PQb/eE5+kZmc2To3Q9gvieUjEyGgj7ncXKperk78BgjGuPv3bnR2FxcG8ISxf6QPm0Ysaw5Un/jXAAA/v1uSjv5KTkGkD4uxC4YvFt1BwQGsou8mObQObESBv/DH9kuU+fB+MMGjoLAW9f3UF91DS6x7NrdWsKrvBxnTzrFELa+0ZX75xRLDTulL+090iXS3Mrr/4GOWiiZZSj+e0az70HuZIOdn+TmX6YqUCtRhM//XwI0ClzsK7/svHougY2d/qdttMdaKBagFC9gt4frsB8Os2XYOXLpNhChN1ADe1yBXnAEB/IZQOEhLB7obuvq7ISJgdvVSl+HrMZOOsE8eKDZ9DONqmCDRSHfC1Z/JVk15VmE1A0NlRHEgObnkcDxMIZ77otk0x/koLo9Z9E/wvh5fVA0VywFDG6pbRetZfjy8jvNAUdZ7AnGNT039ZJ6EcsPumJ4jQNGRIHg9FRQLb6oWk3S8QAAJjwT8jh4Un+CRnpv8RXSjZRIJabxxjGtQ2w5SJ7cZ1cTGSXp6cNCp4JrWdMX0y1Dc3IEAwJ7C/Wv1OyBLxH0/uz4rrIzPASrzT2nHDVZaiplPqPRFJPByC4ojqdYUKZzcQXyF/iVyGlzIlpC20svjhzVWPwIqNVwnegIq461x8oxhEaB1CulriIFiEEByuMunV9hfbO7bNvg0fnZe8PLJO++nWMhdfzLAktLxYbwyeFSpdEPjN1QUIpdgclICqgAKoDCZv/wUT5JQtL0CR3hNJDiOE3i3q4qBruuqm16ijoKmPwKa75CPwl6dmDFlQ+3kVhYi3Hxu4Jdsop4/6ENMCY/qnsiyD6Aj1vRTKTiF0TYMGgmir90L5/budad+3irLNOg2J31Ug6cQZiEvuf08YDLKVD+QuzW+R8qp5f3eF8Jz6ZCWmJrBJA6XzinE9gcVX2ibWgq8FDjtt3T2ADGWIgXdbyvnZAH6J0zu6gHG0sYChshJNP/KNwDI68lVrNwrdqrS/T7dsg+sX3Dj8BE+S/1y+m7HoLC8jvxityRm0N4fsIuHfbSTnePty7DbWeg1u9Efwevw8uf05gkFlPboF0l11LopICQLOELlMX/IWDVEFk/iNYPrqiRkAaiUeIWx969OTV7v+IVIAjfobmaf2W4bUeg172R2S+RPNQK4KdmvyyirtDVOw2htWaC5XS8OTVq+xm0ZJlyf+JpCbU3/8E2hQLtKeJNwf6b4qmjNvJtaLunTuoE59z3gLEQtx/jlSuE7tW8QWTfQsRrMDK+cdYZn02tnxJB2mVyxE6NBaGr+fJ4txll4Lbj20knP8zS56hD94P0pQ1AbuaDzlmXVX/eC13MzLFiDcI9OcdB4tJLDQUcs4bJ4c0byb4NJYhEdhy4hHxPx3/6Vdd28JUUghV69hGa70wevL3Ah8v2tM6d7Tg7vt+O0AkBEfCmTjAuFPowClY7eXE0Js+WEfjKxrqobVGVC0zC5q7UX5Tzt8E5+QeEBBmc3v8RhGViKMCuonROpTe0CCai/EI9RHwuVcr/c32f/z19rI63LPt+qqFGTM6WTr25+uDJAt73L+79YNno0sbUhz1HbD4PNZ1Bv/yNv9upg+XcSnM+xgq1jPZvv8oUN2RrD+WEpiqaE5rjcXIhg4uG9aolR9mDnUt9LFUd5oeLLh0D5cebc32mMYZrjFnClpPjG5FZGUq4NakStcbDY/Qc36wLlbPweRK00Elg+7AiRtI1AbB0w0wi4IDwXREB80ZWf+YmxTjd8YOM1O5VdoB0uPhhEkyquG0B5tKTCci7mKM+iGXpKyMj398FnnMpnxAkgeRi+qHIWyQUJxtiAzhVsRSFRvIA6nMaoCeIGYRzDZY5ipMR2QAB7+tJ/7A/V/nsXtcXdbA1QyVzywBcUvbiBaOdY3ahaPho1tGqXX164JzV4ZkyKF8JR9mqLsfxJM08MTm4rMr01KVhthf+hGy3LwlOJ9BJ78dhmCcuP0An5y4NltF9mVJeDCYrb3nxV/fLeoQ4jPztGO181oV/jRbol+CiSRKTCXzvRXUk8MxDeA/b2unm+8CWGdkEL8fqllRnl0H/6aD+S9TpJRldch3rcAEb2Pfa6bDjSgz83/9Z8mRYBVXUif8xgs3hoj6xsUwskStNfAhA7XV8WR918Gofy2j/+V0t/s9faKflbuYyvBjwC2Qh+1wVA+nARRPB2PhNA8M4OW7yIttXDot6geCxN19LwJkX38rNkDXPyeru5AaYc4agmIMel1jd2fLU2jpcAFsOQwg16nn6YMkReT6CXbfUXlU9iznWr2ssoZvQFS608/4Ny5p66x3Swlgh37Oo7cf95RUHpeuT//l6awCircAx+CheeY63aiYHiZ0nl1u5x7SpqtVN/m40MLY0pc/MabfdlBOSCjqnlJWEIPixALBz899kAVgf+/eD7FTeLPTozayYsf9RCgrZ88SHVi4aVYT9C4tiHN5CkrXymlMxj2A9Zq0UXZJG0TPi3/7Q7h4/5zjy4/ejfg8V9wKZcrj5L1+8C1ydFS/8Da+wahvnRRHdPlAlpFRPZZjGWVGR5yrgApGCLdaiXPOEC7UOf+qCzd0qKWhG7gfvEeOChQ6iXqPL/DU9UGj1ez2U+d9axZa9t3UfUSdXo3dmAogvHO52+gKyuJg9DBTOA30z5v6hoIg57iPJi99qxC5IDJPjeM771NkccNzwxILs+lJYrI+xj4bpqJ+zsLrFSPyMZ4f3FPZFa5bDMKb+2ZQLMn8kEdQoYArQV9m/ndxFXYWqflJ33CX8qhdUbQWzVmT6HvEAXf+TRMVMPOv/27//zLv/+ZEv//MQaFBjoAAa/VO/+/seNqxhm2L7+yuvGUDaZCcVcN5nmLL84Gaxjc18WnrAHrrSCERanbbTI+A5UO2r0H5ZdhiTILwvdJ+Ta7TvS7BCRpjUMjxk37huvoAAAAAA" alt="" width="44" height="44" style="border-radius:50%; flex:none;">Ellie &amp; Pip</div>
+          <div style="font-size:14px; line-height:1.6; color:var(--date);">My own T-shirt brand, with online payments and cash on delivery. A Cloudflare Worker calculates prices on the server, creates Razorpay orders and verifies payment signatures, then logs each order to Google Sheets. Built with AI assistance.</div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:6px;">
+            <span class="tag tag-purple">JavaScript</span>
+            <span class="tag tag-orange">Cloudflare Workers</span>
+            <span class="tag tag-blue">Razorpay</span>
+            <span class="tag tag-green">Google Apps Script</span>
+          </div>
+        </a>
+        <a href="https://sophimary.github.io/Drum-Kit/" target="_blank" rel="noopener noreferrer" class="card-hover" style="display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--highlight);">JavaScript Project</div>
+          <div style="font-size:18px; font-weight:700;">Drum Kit 🥁</div>
+          <div style="font-size:14px; color:var(--date);">An interactive drum kit built with HTML, CSS and JavaScript.</div>
+        </a>
+        <a href="https://sophimary.github.io/Movie-DB/" target="_blank" rel="noopener noreferrer" class="card-hover" style="display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--highlight);">React Project</div>
+          <div style="font-size:18px; font-weight:700;">Movie DB</div>
+          <div style="font-size:14px; color:var(--date);">A movie database application built with React.</div>
+        </a>
+      </div>
+    </div>
+
+    <div id="contact" class="fade-in fade-in-5" style="padding-top:64px; display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center;">
+      <h2 style="margin:0; font-size:30px; font-weight:600; color:var(--strong);">Let's build something together.</h2>
+      <p style="margin:0; font-size:17px; color:var(--muted);">Open to full-stack and backend roles — reach out any time.</p>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:16px; margin-top:8px;">
+        <a href="mailto:sofy.mary@outlook.com" class="btn-hover" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; font-size:15px; font-weight:600; padding:14px 28px; border-radius:999px; background:linear-gradient(135deg, #4F46E5, #9333EA); color:#FFFFFF; box-sizing:border-box;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+          sofy.mary@outlook.com
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+<script>
+  (function () {
+    var root = document.getElementById('page-root');
+    var toggleBtn = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('icon-sun');
+    var moonIcon = document.getElementById('icon-moon');
+    toggleBtn.addEventListener('click', function () {
+      var isDark = root.getAttribute('data-theme') === 'dark';
+      var next = isDark ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      sunIcon.style.display = next === 'dark' ? 'inline-flex' : 'none';
+      moonIcon.style.display = next === 'dark' ? 'none' : 'inline-flex';
+    });
+  })();
+</script>
+</body>
+</html>
