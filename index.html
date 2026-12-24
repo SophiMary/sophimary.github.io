@@ -139,6 +139,15 @@
     .hero-actions a { padding:0 6px !important; font-size:14px !important; white-space:nowrap; }
     .hero-actions svg { margin-right:5px !important; }
   }
+  @media (max-width: 600px) {
+    .hero { min-height:0 !important; padding:52px 0 32px !important; gap:12px !important; }
+    .hero h1 { font-size:46px !important; }
+    .hero p { font-size:17px !important; line-height:1.5 !important; }
+    .hero > div:first-child { font-size:19px !important; }
+    .hero .pill { font-size:13px; padding:5px 12px; }
+    .hero .hero-actions { margin-top:8px !important; }
+    .hero .hero-actions a { height:46px !important; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .fade-in { opacity:1; animation:none; }
     .wave-emoji { animation:none; }
@@ -154,7 +163,7 @@
   </button>
   <div style="max-width:960px; margin:0 auto; padding:0 24px 120px 24px; display:flex; flex-direction:column;">
 
-    <div class="fade-in fade-in-1" style="min-height:100vh; box-sizing:border-box; padding:72px 0 64px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:20px; border-bottom:1px solid var(--border);">
+    <div class="fade-in fade-in-1 hero" style="min-height:100vh; box-sizing:border-box; padding:72px 0 64px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:20px; border-bottom:1px solid var(--border);">
       <div style="font-size:22px; color:var(--muted);"><span class="wave-emoji" style="margin-right:8px;">👋</span>Hello, I'm</div>
       <h1 style="margin:0; font-size:56px; font-weight:700; line-height:1.05; color:var(--strong);">Sophia Mary</h1>
       <p style="margin:0 auto; max-width:620px; font-size:20px; line-height:1.55; color:var(--muted);">I am a software engineer with <span style="color:var(--highlight); font-weight:700;">nearly 6 years</span> at a fintech startup, working on mutual fund data, debt investment integrations and internal tools, with an additional 2 years in quality assurance.</p>
@@ -298,12 +307,7 @@
             <span class="tag tag-orange">WhatsApp ordering</span>
           </div>
         </a>
-        <a href="https://sophimary.github.io/Drum-Kit/" target="_blank" rel="noopener noreferrer" class="card-hover" style="display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
-          <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--highlight);">JavaScript Project</div>
-          <div style="font-size:18px; font-weight:700;">Drum Kit 🥁</div>
-          <div style="font-size:14px; color:var(--date);">An interactive drum kit built with HTML, CSS and JavaScript.</div>
-        </a>
-        <a href="https://sophimary.github.io/Movie-DB/" target="_blank" rel="noopener noreferrer" class="card-hover" style="display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
+        <a href="https://sophimary.github.io/Movie-DB/" target="_blank" rel="noopener noreferrer" class="card-hover" style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px; padding:24px; border:1px solid var(--border); border-radius:12px; color:var(--strong);">
           <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--highlight);">React Project</div>
           <div style="font-size:18px; font-weight:700;">Movie DB</div>
           <div style="font-size:14px; color:var(--date);">A movie database application built with React.</div>
